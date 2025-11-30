@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <link rel="stylesheet" th:href="@{/modificar.css}"/>
+</head>
+<body>
+<h1>Modificar</h1>
+<form th:action="@{/empleados/ModificarEmpleado}" method="post">
+    <table>
+        <tr class="titulos">
+            <td>Dni del Empleado a modificar</td>
+            <td><input type="text" name="dni"/></td>
+        </tr>
+    </table>
+    <button type="submit">Buscar</button>
+</form>
+
+<div th:if="${empleado != null}">
+    <form th:action="@{/empleados/ModificarEmpleado/guardar}" method="post">
+        <input type="hidden" name="dni" th:value="${empleado.dni}"/>
+        <table>
+            <tr>
+                <td class="titulos">Nombre</td>
+                <td><input name="nombre" th:value="${empleado.nombre}"/></td>
+            </tr>
+            <tr>
+                <td class="titulos">Sexo</td>
+                <td><input name="sexo" th:value="${empleado.sexo}"/></td>
+            </tr>
+            <tr>
+                <td class="titulos">Año</td>
+                <td><input name="anyos" th:value="${empleado.anyos}"/></td>
+            </tr>
+            <tr>
+                <td class="titulos">Categoria</td>
+                <td><input name="categoria" th:value="${empleado.categoria}"/></td>
+            </tr>
+        </table>
+        <button type="submit">Modificar</button>
+    </form>
+</div>
+
+</body>
+</html>

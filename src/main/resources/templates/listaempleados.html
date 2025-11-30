@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <link rel="stylesheet" th:href="@{/listar.css}"/>
+</head>
+<body>
+<h1>Listar Empleados</h1>
+<table >
+    <thead>
+    <tr class="titulos">
+        <td>Nombre</td>
+        <td>DNI</td>
+        <td>Sexo</td>
+        <td>Categoria</td>
+        <td>Anios</td>
+    </tr>
+    </thead>
+    <tbody>
+    <tr th:each="empleado : ${empleados}">
+        <td th:text="${empleado.dni}"></td>
+        <td th:text="${empleado.nombre}"></td>
+        <td th:text="${empleado.sexo}"></td>
+        <td th:text="${empleado.categoria}"></td>
+        <td th:text="${empleado.anyos}"></td>
+    </tr>
+    </tbody>
+</table>
+</body>
+</html>

@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <link rel="stylesheet" th:href="@{/index.css}"/>
+</head>
+<body>
+<h1>Menu de Opciones Empleados</h1>
+
+<div class="opciones">
+    <p class="listar"><a th:href="@{/empleados/ListaEmpleados}">Listar empleados</a></p>
+    <p class="salario"><a th:href="@{/empleados/MostrarSueldo}">Mostrar salario de un empleado</a></p>
+    <p class="modificar"><a th:href="@{/empleados/ModificarEmpleado}">Modificar un empleado</a></p>
+</body>
+</html>

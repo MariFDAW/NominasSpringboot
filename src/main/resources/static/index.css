@@ -1,0 +1,73 @@
+* {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #fffffe;
+    background-color: #34363a;
+}
+
+h1 {
+    text-align: center;
+    background-color: #16161a;
+    color: #fffffe;
+    width: 40%;
+    margin: 2% auto;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.opciones {
+    width: 95%;
+    height: 60%;
+    margin: 10% auto 0 auto;
+    text-align: center;
+    border-style: none;
+}
+
+.opciones p {
+    background-color: #16161a;
+    box-sizing: border-box;
+    /*Mantiene las cosas dentro del ancho establecido*/
+    /*Aplico una transicion a estas propiedades del p*/
+    transition: box-shadow 0.3s ease;
+    transition: transform 0.3s ease;
+}
+
+a {
+    border-radius: 10px;
+    margin: 0 auto 20px auto;
+    padding: 20px 550px ;
+    background-color: #16161a;
+    color: #fffffe;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.opciones .listar,
+.opciones .salario,
+.opciones .modificar {
+    background-color: #16161a;
+    width: 100%;
+    padding: 20px 50px;
+    border-radius: 10px;
+    margin: 30px auto;
+}
+
+.opciones p:hover {
+    background-color: #7f5af0;
+    /*Aplica iluminacion al pasar*/
+    box-shadow: 0 0 8px #7f5af0;
+    color: #fffffe;
+    text-decoration: none;
+    font-weight: bold;
+    /*Agranda el tamaño sin afectar a que se mueva el resto e componentes*/
+    transform: scale(1.05);
+}
+
+.opciones p:hover a {
+    background-color: #7f5af0;
+}
+
+.opciones p:active,
+.opciones p:active a {
+    background-color: #fffffe;
+    color: #7f5af0;
+}
